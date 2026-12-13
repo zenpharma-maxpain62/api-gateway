@@ -1,0 +1,21 @@
+name: test-workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+
+  build:
+    runs-on: ubuntu-latest
+    permission:
+      id-token: write
+      contents: read
+
+    steps:
+      - name: checkout
+        id: checkout
+        uses: actions/checkout@v4
+      
+      - name: print output
+        run: |
+          echo ${{ steps.checkout.outputs }}
