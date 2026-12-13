@@ -18,4 +18,4 @@ jobs:
       
       - name: print output
         run: |
-          echo ${{ steps.checkout.outputs.sha }}
+          echo "${{ steps.checkout.outp  uts.sha }}"
