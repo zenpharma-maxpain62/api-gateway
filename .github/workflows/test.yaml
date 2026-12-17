@@ -19,7 +19,7 @@ jobs:
       - name: pass output to GITHUB_OUTPUT
         id: image_tag
         run: |
-          IMAGE_TAG = $(git rev-parse HEAD) 
+          IMAGE_TAG=$(git rev-parse HEAD)
           echo "IMAGE_TAG=$IMAGE_TAG" >> "$GITHUB_OUTPUT"
 
       - name: print GITHUB_OUTPUT value
